@@ -13,6 +13,8 @@ cd GlassBili
 make package
 ```
 
+每次推送到 `main` 也会通过 GitHub Actions 在 macOS 上编译，并把 `.deb` 上传为 workflow artifact。可在仓库的 Actions → Build 页面手动重新运行。
+
 生成的是 tweak 包，**不是已修改或已签名的 IPA**。在越狱设备上安装该包后，过滤器只会把它加载进 B 站。若要用于侧载 IPA，需要另行将编译所得 dylib 注入 IPA 并用自己的证书重签；本项目没有执行或验证这一过程。
 
 ## 验证范围
