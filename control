@@ -1,0 +1,9 @@
+Package: com.local.glassbili
+Name: GlassBili
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Liquid Glass style for Bilibili 9.22.0's phone tab bar
+Maintainer: local
+Author: local
+Section: Tweaks
+Depends: mobilesubstrate
