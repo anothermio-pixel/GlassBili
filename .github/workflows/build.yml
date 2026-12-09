@@ -12,10 +12,11 @@ jobs:
   build:
     runs-on: macos-latest
     timeout-minutes: 30
-    env:
-      THEOS: ${{ runner.temp }}/theos
     steps:
       - uses: actions/checkout@v4
+
+      - name: Set Theos path
+        run: echo "THEOS=$RUNNER_TEMP/theos" >> "$GITHUB_ENV"
 
       - name: Install build tools
         run: brew install dpkg ldid
